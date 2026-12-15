@@ -30,6 +30,7 @@ captures/
 *.aab
 *.apk
 output-metadata.json
+keepRules/
 
 # IntelliJ
 *.iml
