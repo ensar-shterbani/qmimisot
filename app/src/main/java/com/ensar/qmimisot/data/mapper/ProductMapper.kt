@@ -1,10 +1,9 @@
-package com.ensar.qmimisot.core.mapper
+package com.ensar.qmimisot.data.mapper
 
 import com.ensar.qmimisot.data.local.entities.ProductEntity
 import com.ensar.qmimisot.data.model.Category
 import com.ensar.qmimisot.data.model.Product
 
-class ProductMapper {
     fun ProductEntity.toModel(category: Category?): Product =
         Product(
             productId = productId,
@@ -28,4 +27,3 @@ class ProductMapper {
             imageUri = imageUri,
             createdAt = createdAt,
         )
-}

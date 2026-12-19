@@ -1,9 +1,8 @@
-package com.ensar.qmimisot.core.mapper
+package com.ensar.qmimisot.data.mapper
 
 import com.ensar.qmimisot.data.model.Category
 import com.ensar.qmimisot.data.local.entities.CategoryEntity
 
-class CategoryMapper {
     fun CategoryEntity.toModel(): Category =
         Category(
             categoryId = categoryId,
@@ -15,4 +14,3 @@ class CategoryMapper {
             categoryId = categoryId,
             name = name,
         )
-}

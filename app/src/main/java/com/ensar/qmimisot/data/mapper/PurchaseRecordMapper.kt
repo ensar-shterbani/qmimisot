@@ -1,10 +1,9 @@
-package com.ensar.qmimisot.core.mapper
+package com.ensar.qmimisot.data.mapper
 
 import com.ensar.qmimisot.data.local.entities.PurchaseRecordEntity
 import com.ensar.qmimisot.data.model.PurchaseRecord
 import com.ensar.qmimisot.data.model.Store
 
-class PurchaseRecordMapper {
     fun PurchaseRecordEntity.toModel(store: Store): PurchaseRecord =
         PurchaseRecord(
             purchaseId = purchaseId,
@@ -32,4 +31,3 @@ class PurchaseRecordMapper {
             notes = notes,
             createdAt = createdAt,
         )
-}

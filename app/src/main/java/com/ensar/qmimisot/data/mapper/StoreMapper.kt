@@ -1,9 +1,8 @@
-package com.ensar.qmimisot.core.mapper
+package com.ensar.qmimisot.data.mapper
 
 import com.ensar.qmimisot.data.local.entities.StoreEntity
 import com.ensar.qmimisot.data.model.Store
 
-class StoreMapper {
     fun StoreEntity.toModel(): Store =
         Store(
             storeId = storeId,
@@ -17,4 +16,3 @@ class StoreMapper {
             name = name,
             locationNote = locationNote,
         )
-}
