@@ -1,4 +1,4 @@
-package com.ensar.qmimisot.core.model
+package com.ensar.qmimisot.data.model
 
 data class Store(
     val storeId: Long = 0L,

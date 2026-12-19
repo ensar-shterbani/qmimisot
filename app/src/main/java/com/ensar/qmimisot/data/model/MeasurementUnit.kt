@@ -1,4 +1,4 @@
-package com.ensar.qmimisot.core.model
+package com.ensar.qmimisot.data.model
 
 enum class UnitFamily(val baseUnitSymbol: String) {
     WEIGHT("kg"),

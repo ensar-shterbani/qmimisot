@@ -1,4 +1,4 @@
-package com.ensar.qmimisot.core.model
+package com.ensar.qmimisot.data.model
 
 data class Product(
     val productId: Long = 0L,

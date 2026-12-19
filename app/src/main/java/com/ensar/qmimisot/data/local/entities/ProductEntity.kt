@@ -5,7 +5,7 @@ import androidx.room.Entity
 import androidx.room.ForeignKey
 import androidx.room.Index
 import androidx.room.PrimaryKey
-import com.ensar.qmimisot.core.model.UnitFamily
+import com.ensar.qmimisot.data.model.UnitFamily
 
 @Entity(
     tableName = "products",

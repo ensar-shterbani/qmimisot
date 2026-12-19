@@ -5,7 +5,7 @@ import androidx.room.Entity
 import androidx.room.ForeignKey
 import androidx.room.Index
 import androidx.room.PrimaryKey
-import com.ensar.qmimisot.core.model.PurchaseUnit
+import com.ensar.qmimisot.data.model.PurchaseUnit
 
 @Entity(
     tableName = "purchase_records",
