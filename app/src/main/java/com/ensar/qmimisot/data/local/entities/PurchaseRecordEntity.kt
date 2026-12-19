@@ -1,4 +1,4 @@
-package com.ensar.qmimisot.data.local.entity
+package com.ensar.qmimisot.data.local.entities
 
 import androidx.room.ColumnInfo
 import androidx.room.Entity

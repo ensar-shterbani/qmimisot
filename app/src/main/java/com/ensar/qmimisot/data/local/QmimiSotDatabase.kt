@@ -4,10 +4,14 @@ import android.content.Context
 import androidx.room.Database
 import androidx.room.Room
 import androidx.room.RoomDatabase
-import com.ensar.qmimisot.data.local.entity.CategoryEntity
-import com.ensar.qmimisot.data.local.entity.ProductEntity
-import com.ensar.qmimisot.data.local.entity.PurchaseRecordEntity
-import com.ensar.qmimisot.data.local.entity.StoreEntity
+import com.ensar.qmimisot.data.local.dao.CategoryDao
+import com.ensar.qmimisot.data.local.dao.ProductDao
+import com.ensar.qmimisot.data.local.dao.PurchaseRecordDao
+import com.ensar.qmimisot.data.local.dao.StoreDao
+import com.ensar.qmimisot.data.local.entities.CategoryEntity
+import com.ensar.qmimisot.data.local.entities.ProductEntity
+import com.ensar.qmimisot.data.local.entities.PurchaseRecordEntity
+import com.ensar.qmimisot.data.local.entities.StoreEntity
 
 @Database(
     entities = [
@@ -21,7 +25,10 @@ import com.ensar.qmimisot.data.local.entity.StoreEntity
 )
 abstract class QmimiSotDatabase : RoomDatabase() {
 
-    // TODO: Add abstract DAO accessors here (e.g., abstract fun productDao(): ProductDao)
+    abstract fun productDao(): ProductDao
+    abstract fun categoryDao(): CategoryDao
+    abstract fun storeDao(): StoreDao
+    abstract fun purchaseRecordDao(): PurchaseRecordDao
 
     companion object {
         private const val DATABASE_NAME = "qmimi_sot.db"
