@@ -1,4 +1,4 @@
-package com.ensar.qmimisot.ui.theme
+package com.ensar.qmimisot.core.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
