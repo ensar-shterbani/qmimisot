@@ -5,6 +5,7 @@ import androidx.room.Entity
 import androidx.room.ForeignKey
 import androidx.room.Index
 import androidx.room.PrimaryKey
+import com.ensar.qmimisot.core.model.UnitFamily
 
 @Entity(
     tableName = "products",
@@ -31,7 +32,7 @@ data class ProductEntity (
     @ColumnInfo(name = "category_id")
     val categoryId: Long? = null,
     @ColumnInfo(name = "unit_family")
-    val unitFamily: String,
+    val unitFamily: UnitFamily,
     val description: String? = null,
     @ColumnInfo(name = "image_uri")
     val imageUri: String? = null,

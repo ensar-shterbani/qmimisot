@@ -4,6 +4,7 @@ import android.content.Context
 import androidx.room.Database
 import androidx.room.Room
 import androidx.room.RoomDatabase
+import androidx.room.TypeConverters
 import com.ensar.qmimisot.data.local.dao.CategoryDao
 import com.ensar.qmimisot.data.local.dao.ProductDao
 import com.ensar.qmimisot.data.local.dao.PurchaseRecordDao
@@ -23,6 +24,7 @@ import com.ensar.qmimisot.data.local.entities.StoreEntity
     version = 1,
     exportSchema = true
 )
+@TypeConverters(Converters::class)
 abstract class QmimiSotDatabase : RoomDatabase() {
 
     abstract fun productDao(): ProductDao

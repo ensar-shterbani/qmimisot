@@ -5,6 +5,7 @@ import androidx.room.Entity
 import androidx.room.ForeignKey
 import androidx.room.Index
 import androidx.room.PrimaryKey
+import com.ensar.qmimisot.core.model.PurchaseUnit
 
 @Entity(
     tableName = "purchase_records",
@@ -40,7 +41,7 @@ data class PurchaseRecordEntity(
     val priceMinorUnits: Long,
     val quantity: Double,
     @ColumnInfo(name = "purchase_unit")
-    val purchaseUnit: String,
+    val purchaseUnit: PurchaseUnit,
     @ColumnInfo(name = "pack_multiplier")
     val packMultiplier: Long = 1L,
     @ColumnInfo(name = "purchase_date")
