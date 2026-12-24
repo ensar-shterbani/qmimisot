@@ -1,8 +1,8 @@
 package com.ensar.qmimisot.data.local
 
 import androidx.room.TypeConverter
-import com.ensar.qmimisot.core.model.PurchaseUnit
-import com.ensar.qmimisot.core.model.UnitFamily
+import com.ensar.qmimisot.data.model.PurchaseUnit
+import com.ensar.qmimisot.data.model.UnitFamily
 
 class Converters {
     @TypeConverter
