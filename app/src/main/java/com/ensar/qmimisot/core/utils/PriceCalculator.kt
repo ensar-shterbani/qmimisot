@@ -1,4 +1,4 @@
-package com.ensar.qmimisot.core.domain
+package com.ensar.qmimisot.core.utils
 
 import com.ensar.qmimisot.data.model.PurchaseRecord
 import com.ensar.qmimisot.data.model.PurchaseUnit
